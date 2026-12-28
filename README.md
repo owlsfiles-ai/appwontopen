@@ -1,5 +1,15 @@
 # appwontopen
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [appwontopen-0.1.0-py3-none-any.whl](https://github.com/owlsfiles-ai/appwontopen/releases/download/v0.1.0/appwontopen-0.1.0-py3-none-any.whl)
+- [appwontopen-0.1.0.pyz](https://github.com/owlsfiles-ai/appwontopen/releases/download/v0.1.0/appwontopen-0.1.0.pyz)
+- [appwontopen-0.1.0.tar.gz](https://github.com/owlsfiles-ai/appwontopen/releases/download/v0.1.0/appwontopen-0.1.0.tar.gz)
+- [صفحة الإصدارات | All releases](https://github.com/owlsfiles-ai/appwontopen/releases)
+<!-- downloads:end -->
+
+
 **One app, why won't it launch? Read-only, shareable triage for the person helping you.**
 
 AI-generated, human-reviewed. Alpha (0.1.0). GPL-3.0-or-later.
